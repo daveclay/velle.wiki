@@ -20,3 +20,11 @@
 - "sorting should be buttons available on each column header on the list view"
 
 Splitting up UX from UI allows UX to be re-used, but also de-clutters UI concerns from UX concerns. It allows UI changes to be made without breaking UX rules.
+
+# Pushing Separate UX Components
+- React provides a way to build separate UI components
+- But they easily tend to get tightly coupled to where they're used
+- Because they're UI components, not UX components (they describe visual rules rather than agnostic interactive rules)
+- Re-usable UX components - describe a component as the data it shows and how it can be interacted with
+- apply visual rules to UX components to build UI.
+- "assemble" step that builds a frontend by applying UI declarations to various UX components 
